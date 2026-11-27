@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La Belle — Assinatura do Clube</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="brand-area">
+      <div class="brand-top">
+        <a href="inicio.html" class="brand-title">LA BELLE</a>
+      </div>
+      <span class="brand-subtitle">Venha conhecer nossa história!</span>
+    </div>
+
+    <div class="header-icons">
+      <button class="icon-btn" title="Pedidos e Reservas" onclick="window.location.href='pedidos.html'">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="4" width="18" height="4" rx="1"/>
+          <path d="M5 8v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8"/>
+          <path d="M10 12h4"/>
+        </svg>
+      </button>
+      <button class="icon-btn" title="Início" onclick="window.location.href='inicio.html'">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 10.5L12 3l9 7.5"/>
+          <path d="M5 9.5V20h14V9.5"/>
+          <path d="M10 20v-6h4v6"/>
+        </svg>
+      </button>
+      <button class="icon-btn" title="Login e Cadastro" onclick="window.location.href='telalogin.html'">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="8" r="4"/>
+          <path d="M5 20c1.5-4 12.5-4 14 0"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <div class="menu-header-row">
+      <h1>Planos do Clube do Livro</h1>
+      <a href="clube-box.html" class="btn-outline">&larr; Voltar ao Clube</a>
+    </div>
+
+    <section class="menu-grid">
+      <article class="menu-item-card">
+        <div class="menu-item-body">
+          <h2>Plano Capítulo</h2>
+          <p>Ideal para começar: 1 livro selecionado do mês, marca-páginas exclusivo e acesso à playlist oficial.</p>
+          <div class="menu-price-row">
+            <span class="price-tag">R$ 59,90/mês</span>
+            <a href="telalogin.html" class="btn-labelle" style="margin-top:0; padding:8px 16px;">Escolher</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="menu-item-card" style="background-color: var(--bg-card-active);">
+        <div class="menu-item-body">
+          <h2>Plano Edição Completa</h2>
+          <p>O favorito dos leitores: Livro do mês + marca-páginas + playlist + <strong>Cupom Secreto</strong> para o doce inédito na cafeteria.</p>
+          <div class="menu-price-row">
+            <span class="price-tag">R$ 79,90/mês</span>
+            <a href="telalogin.html" class="btn-labelle" style="margin-top:0; padding:8px 16px;">Assinar Agora</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="menu-item-card">
+        <div class="menu-item-body">
+          <h2>Plano Mecenas Literário</h2>
+          <p>Caixa completa + 2 cafés especiais por mês na loja física + vaga garantida nos encontros presenciais do clube.</p>
+          <div class="menu-price-row">
+            <span class="price-tag">R$ 109,90/mês</span>
+            <a href="telalogin.html" class="btn-labelle" style="margin-top:0; padding:8px 16px;">Escolher</a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <div class="divider-line"></div>
+  </main>
+
+  <footer>
+    <svg class="ornament" width="220" height="34" viewBox="0 0 220 34" fill="none" stroke="#5C291E" stroke-width="0.95" stroke-linecap="round">
+      <path d="M10 6 H95 C102 6, 106 10, 110 16 C114 10, 118 6, 125 6 H210" />
+      <path d="M110 16 C106 22, 107 28, 110 31 C113 28, 114 22, 110 16 Z" />
+    </svg>
+  </footer>
+  <div class="bottom-bar"></div>
+</body>
+</html>

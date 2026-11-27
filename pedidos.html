@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La Belle — Pedidos e Reservas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="brand-area">
+      <div class="brand-top">
+        <a href="inicio.html" class="brand-title">LA BELLE</a>
+      </div>
+      <span class="brand-subtitle">Venha conhecer nossa história!</span>
+    </div>
+
+    <div class="header-icons">
+      <button class="icon-btn" title="Início" onclick="window.location.href='inicio.html'">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M3 10.5L12 3l9 7.5"/>
+          <path d="M5 9.5V20h14V9.5"/>
+          <path d="M10 20v-6h4v6"/>
+        </svg>
+      </button>
+      <button class="icon-btn" title="Login e Cadastro" onclick="window.location.href='telalogin.html'">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="8" r="4"/>
+          <path d="M5 20c1.5-4 12.5-4 14 0"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <div class="menu-header-row">
+      <h1>Pedidos &amp; Reservas</h1>
+      <a href="home.html" class="btn-outline">&larr; Voltar à Loja</a>
+    </div>
+
+    <section class="form-grid-2">
+      <div class="form-box">
+        <h2 style="font-family:'Cormorant Garamond',serif; font-size:2rem; margin-bottom:14px;">Fazer Pedido para Retirada</h2>
+        <form onsubmit="event.preventDefault(); alert('Pedido registado com sucesso! Em breve estará pronto na bancada da La Belle.');">
+          <div class="field-group">
+            <label for="ped-nome">Seu Nome:</label>
+            <input id="ped-nome" type="text" required placeholder="Como devemos chamar você?">
+          </div>
+          <div class="field-group">
+            <label for="ped-item">Escolha um Item:</label>
+            <select id="ped-item">
+              <option>Poção de Valory (Sobremesa) — R$ 26,00</option>
+              <option>Ato Final da Ópera — R$ 28,00</option>
+              <option>Nuvem de Red Velvet — R$ 25,00</option>
+              <option>Espresso Clássico — R$ 9,50</option>
+              <option>Frappé Sinfonia de Cacau — R$ 19,00</option>
+              <option>Livro: Era Uma Vez Um Coração Partido — R$ 54,90</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label for="ped-obs">Observações ou Cupom do Clube:</label>
+            <input id="ped-obs" type="text" placeholder="Ex.: Cupom clube #NOV26">
+          </div>
+          <button type="submit" class="btn-labelle">Confirmar Pedido</button>
+        </form>
+      </div>
+
+      <div class="form-box">
+        <h2 style="font-family:'Cormorant Garamond',serif; font-size:2rem; margin-bottom:14px;">Reservar Mesa de Leitura</h2>
+        <form onsubmit="event.preventDefault(); alert('Mesa reservada com carinho! Esperamos você na La Belle.');">
+          <div class="field-group">
+            <label for="res-nome">Nome Completo:</label>
+            <input id="res-nome" type="text" required placeholder="Digite seu nome...">
+          </div>
+          <div class="field-group">
+            <label for="res-data">Data e Horário:</label>
+            <input id="res-data" type="datetime-local" required>
+          </div>
+          <div class="field-group">
+            <label for="res-pessoas">Quantidade de Leitores:</label>
+            <select id="res-pessoas">
+              <option>1 pessoa (Canto silencioso)</option>
+              <option>2 pessoas</option>
+              <option>3 a 4 pessoas</option>
+            </select>
+          </div>
+          <button type="submit" class="btn-labelle">Reservar Mesa</button>
+        </form>
+      </div>
+    </section>
+
+    <div class="divider-line"></div>
+  </main>
+
+  <footer>
+    <svg class="ornament" width="220" height="34" viewBox="0 0 220 34" fill="none" stroke="#5C291E" stroke-width="0.95" stroke-linecap="round">
+      <path d="M10 6 H95 C102 6, 106 10, 110 16 C114 10, 118 6, 125 6 H210" />
+      <path d="M110 16 C106 22, 107 28, 110 31 C113 28, 114 22, 110 16 Z" />
+    </svg>
+  </footer>
+  <div class="bottom-bar"></div>
+</body>
+</html>
